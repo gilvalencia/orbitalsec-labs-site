@@ -1,0 +1,11 @@
+/* TEAM */
+Space Security: Irene Vega
+Consulting: Mario Lamas
+IR: Noa Piñeiro
+Site: https://orbitalsec-labs.github.io/
+
+/* THANKS */
+Tools: TailwindCSS, GitHub Pages
+
+/* SITE */
+Last update: 2025-09-19
